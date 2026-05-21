@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Editor / OS
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Downloaded / generated artifacts (NOT JSONL corpora — those are tracked)
+data/*.index
+data/corpus/corpus_embeddings/
+output/
+eval_results/
+
+# Hugging Face / model caches
+.cache/
+hf_cache/
+
+# Secrets
+.env
+.env.local
+*.pem
