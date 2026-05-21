@@ -35,7 +35,7 @@ If you have a heavy workload (batch retrieval, integration with a prover, large-
 ### 1. Install
 
 ```bash
-git clone https://github.com/mikeljl/lean-finder.git
+git clone https://github.com/delta-lab-ai/lean-finder.git
 cd lean-finder
 pip install -r requirements.txt
 ```
